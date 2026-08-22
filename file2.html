@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="display()">submit</button>
+
+    <ol id="display"></ol>
+
+    <script>
+
+        let div = document.getElementById("display")
+
+        function display() {
+            let btn = document.createElement("li");
+            btn.textContent = "submit";
+            btn.style.color = "red"
+            btn.style.border = "None";
+            btn.style.fontSize = "200px";
+            div.appendChild(btn)
+        }
+
+    </script>
+</body>
+
+</html>

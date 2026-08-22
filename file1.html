@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form">
+        Name : <input type="text" id="name">
+        Email : <input type="text" id="email">
+        Phone : <input type="text" id="phone">
+        <button onclick="display()">submit</button>
+
+    </form>
+
+
+    <script>
+
+        function display()
+        {
+            let demo = document.getElementById("name").value;
+            console.log(demo);
+            document.write(demo)
+            
+        }
+
+    </script>
+</body>
+</html>
